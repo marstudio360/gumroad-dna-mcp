@@ -1,5 +1,7 @@
 # GumroadDNA MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-marstudio360-gumroad-dna-mcp-483e0a2b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-marstudio360-gumroad-dna-mcp-483e0a2b)
+
 The Gumroad API v2 from chat: products, files, sales, refunds, licenses, plus niche scans.
 
 GumroadDNA gives your AI 44 tools over the Gumroad API v2: create a product end to end (file, cover, thumbnail, publish), update, publish and archive products, manage product images, list and refund sales, resend receipts, mark orders shipped, read subscribers, verify and toggle license keys, manage offer codes, custom fields and webhooks, and get a today, week and month revenue snapshot. It also reads the public Gumroad storefront for any keyword (how many products, the price spread, top sellers by rating count) so you can size a niche before you enter it.
